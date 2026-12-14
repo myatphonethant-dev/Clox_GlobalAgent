@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Clox.AI/Clox.AI.csproj" />
+    <Project Path="src/Clox.API/Clox.API.csproj" />
+    <Project Path="src/Clox.Core/Clox.Core.csproj" />
+    <Project Path="src/Clox.Infrastructure/Clox.Infrastructure.csproj" />
+    <Project Path="src/Clox.Skills/Clox.Skills.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Clox.Tests/Clox.Tests.csproj" />
+  </Folder>
+</Solution>

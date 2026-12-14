@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Clox.Core\Clox.Core.csproj" />
+    <ProjectReference Include="..\Clox.AI\Clox.AI.csproj" />
+    <ProjectReference Include="..\Clox.Skills\Clox.Skills.csproj" />
+    <ProjectReference Include="..\Clox.Infrastructure\Clox.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
