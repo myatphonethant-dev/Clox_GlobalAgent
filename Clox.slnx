@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="data/AGENT.md" />
+  </Folder>
   <Folder Name="/src/">
     <Project Path="src/Clox.AI/Clox.AI.csproj" />
     <Project Path="src/Clox.API/Clox.API.csproj" />

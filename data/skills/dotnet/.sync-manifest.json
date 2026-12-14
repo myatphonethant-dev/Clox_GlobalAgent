@@ -1,0 +1,14 @@
+﻿{
+    "source":  "https://github.com/dotnet/skills.git",
+    "branch":  "main",
+    "commit":  "37a179d",
+    "syncedAt":  "2026-12-14T18:14:46.5543686Z",
+    "plugins":  [
+                    "dotnet",
+                    "dotnet-aspnetcore",
+                    "dotnet-data",
+                    "dotnet-diag",
+                    "dotnet-test"
+                ],
+    "skillCount":  21
+}
