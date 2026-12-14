@@ -14,8 +14,16 @@ public static class DependencyInjection
         services.Configure<GeminiOptions>(
             configuration.GetSection(GeminiOptions.SectionName));
 
-        services.AddHttpClient<IAiProvider, GeminiAiProvider>()
-            .AddStandardResilienceHandler();
+        services.AddHttpClient<IAiProvider, GeminiAiProvider>(client =>
+            {
+                client.Timeout = TimeSpan.FromMinutes(3);
+            })
+            .AddStandardResilienceHandler(options =>
+            {
+                options.AttemptTimeout.Timeout = TimeSpan.FromSeconds(60);
+                options.TotalRequestTimeout.Timeout = TimeSpan.FromMinutes(3);
+                options.CircuitBreaker.SamplingDuration = TimeSpan.FromMinutes(2);
+            });
 
         return services;
     }
